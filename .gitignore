@@ -28,6 +28,6 @@ x86/
 .hw_server/
 .Xil/
 
-# OS Specific
+# OS-specific
 .DS_Store
 Thumbs.db
