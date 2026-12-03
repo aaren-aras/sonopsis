@@ -33,17 +33,16 @@ git clone https://github.com/aaren-aras/sonopsis.git
 cd sonopsis
 ```
 
-If you've already installed the prequisites, jump ahead to [Running Locally](#running-locally).
+If you've already installed the prerequisites, jump ahead to [Running Locally](#running-locally).
 
 ### Installing Prerequisites
 **APT** (the default **Ubuntu** package manager) usually ships an older **CMake** version by default,
-so install modern CMake through Kitware's official repository along with the build essentials:
+so install modern CMake through Kitware's official repository alongside the other dependencies:
 
 ```bash
 sudo apt update && sudo apt install -y \
 	software-properties-common lsb-release wget gpg \
-	build-essential gcc g++ \ 
-	cmake python3-venv python3-pip
+	cmake build-essential python3-venv python3-pip
 ```
 
 Next, import Kitware's GPG signing key *(so APT can verify package authenticity)* and their repository:
@@ -95,7 +94,7 @@ source .venv/bin/activate
 .venv/bin/pip install -r requirements.txt
 ```
 
-Then, configure the `build/` directory and compile the project executables and CUDA kernels:
+Then, configure the `build/` directory and compile the project executable and CUDA kernels:
 
 ```bash
 cmake -B build
